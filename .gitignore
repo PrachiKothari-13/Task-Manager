@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings
+
+## Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+## Env / secrets
+appsettings.Development.json
+*.env
+.env.local
+
+## OS
+.DS_Store
+Thumbs.db
